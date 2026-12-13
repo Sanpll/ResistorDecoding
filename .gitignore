@@ -1,0 +1,14 @@
+# Python and IDE
+.env
+.venv/
+.idea/
+__pycache__/
+
+
+# Training artefacts
+checkpoints/
+output/
+log/
+
+
+TODO.txt
